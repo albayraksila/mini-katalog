@@ -19,8 +19,8 @@ Bu uygulama, Flutter ile mobil uygulama geliştirme dersi kapsamında hazırlana
 
 ## Kullanılan Flutter Sürümü
 
-- Flutter SDK: 3.x.x (Stable)
-- Dart SDK: 3.x.x
+- Flutter SDK: 3.27.4 (Stable)
+- Dart SDK: 3.6.2
 
 ## Kullanılan Teknolojiler
 
@@ -70,18 +70,24 @@ lib/
 ## Ekran Görüntüleri
 
 ### Ana Sayfa
-- Kahve ve tatlı ürünleri GridView ile kart şeklinde listelenir
-- Üstte arama çubuğu ve kampanya banner'ı bulunur
-- Kategori filtreleme butonları mevcuttur (Sıcak Kahve, Soğuk Kahve, Çay, Tatlı)
+Kahve ve tatlı ürünleri GridView ile kart şeklinde listelenir. Üstte arama çubuğu ve kampanya banner'ı bulunur.
+
+![Ana Sayfa](screenshots/anasayfa.png)
+
+### Kategori Filtreleme
+Kategori butonları ile ürünler filtrelenebilir (Sıcak Kahve, Soğuk Kahve, Çay, Tatlı).
+
+![Filtreler](screenshots/filtreler.png)
 
 ### Ürün Detay
-- Ürün görseli, açıklama ve detaylar (menşe, yoğunluk, boyut)
-- Sepete ekleme butonu
+Ürün görseli, açıklama ve detaylar (menşe, yoğunluk, boyut). Sepete ekleme butonu.
+
+![Ürün Detay](screenshots/detay.png)
 
 ### Sepet
-- Sepete eklenen ürünler listelenir
-- Ürün çıkarma ve toplam fiyat hesaplama
-- Sipariş ver butonu (simülasyon)
+Sepete eklenen ürünler listelenir. Ürün çıkarma, toplam fiyat hesaplama ve sipariş simülasyonu.
+
+![Sepet](screenshots/sepet.png)
 
 ## Notlar
 
